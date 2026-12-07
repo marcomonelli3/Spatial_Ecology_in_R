@@ -1,24 +1,3 @@
-#Script to estimate the amount of temporal overlap of different species
-
-install.packages("overlap") 
-
-library(overlap)
-
-data(kerinci)
-head(kerinci)
-
-circtime <- kerinci$Time * 2 * pi
-circtime 
-
-kerinci$circtime <- kerinci$Time * 2 * pi
-head(kerinci)
-
-tiger <- kerinci[kerinci$Sps == "tiger",]
-densityPlot(tiger$circtime)
-
-tigertime <- tiger$circtime
-
---------------------------------------------------------------------------------------------------------------------------------------
 # Once we have seen how species are related to each other is space we can proceed to look at how they are related to each other in time
 
 # install.packages("overlap")
