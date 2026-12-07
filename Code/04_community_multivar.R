@@ -16,7 +16,7 @@ dcal4 = 1.47888
 
 total = dcal1 + dcal2 + dcal3 + dcal4
 #or:
-total <- sum(c(dacl1, dcal2, dcal3, dcal4))
+total <- sum(c(dcal1, dcal2, dcal3, dcal4))
 
 percdcal1 = dcal1 * 100 / total
 percdcal2 = dcal2 * 100 / total
